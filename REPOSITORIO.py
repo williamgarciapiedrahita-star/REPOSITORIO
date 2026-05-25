@@ -14,3 +14,13 @@ def calcular_cantidad_pedido(stock_actual, stock_minimo_requerido):
  else:
   return 0
 
+#salida
+print("|==========LISTA DE PEDIDOS==========|")
+for articulo in inventario:
+ codigo_articulo = articulo[0]
+ nombre_articulo = articulo[1]
+ stock_actual = articulo[2]
+ stock_minimo_requerido = articulo[3]
+ pedido = calcular_cantidad_pedido(stock_actual, stock_minimo_requerido)
+
+print(f"{nombre_articulo:<20}|{pedido}")
